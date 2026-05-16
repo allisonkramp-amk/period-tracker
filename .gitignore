@@ -1,0 +1,7 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+period_entries_backup.csv
+period_entries.csv
